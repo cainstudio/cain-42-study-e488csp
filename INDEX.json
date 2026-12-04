@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e488-csp1-cost-selection-2026-12-01",
+  "seal": "OMEGA-000001513",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T03:40:34Z",
+  "sealed_merkle_root": "8cfc9c2cd5547551b9d99e061dd9cc4920c2d9bfbfa3b5ee04c7d2eb7e922077",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]

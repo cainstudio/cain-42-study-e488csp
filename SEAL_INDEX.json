@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e488-csp1-cost-selection-2026-12-01": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e488-csp1-cost-selection-2026-12-01/",
+   "decision_id": "fd_3c839290ab224e3cbf022f37",
+   "ip_flagged": 0,
+   "merkle_root": "8cfc9c2cd5547551b9d99e061dd9cc4920c2d9bfbfa3b5ee04c7d2eb7e922077",
+   "seal_label": "OMEGA-000001513",
+   "seal_number": 1513,
+   "sealed_at": "2026-12-01T03:40:34Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_csp1_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
